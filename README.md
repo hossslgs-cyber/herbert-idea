@@ -1,4 +1,4 @@
-I’ll go with the health aspect as it is something I have already thought about a few years back while attending an innovation program and from experience I have through the provinces.
+I’ll go with the health aspect as it is something I have already thought about a few years back while attending an innovation program and from experiences I have travelling around the provinces.
 
 
 
